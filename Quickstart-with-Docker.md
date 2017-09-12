@@ -1,4 +1,4 @@
-## Quick Start a Simulate Cluster on One Machine
+Start a Simulate Cluster on One Machine.
 
 Create PhxQueue image:
 
