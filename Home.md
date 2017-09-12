@@ -10,4 +10,4 @@
 
 ### 官方文章
 
-- [微信开源PhxQueue：高可用、高可靠、高性能的分布式队列](http://mp.weixin.qq.com) 
+- [微信开源PhxQueue：高可用、高可靠、高性能的分布式队列](https://mp.weixin.qq.com/s?__biz=MzI4NDMyNTU2Mw==&mid=2247484031&idx=1&sn=f743aa5dcba76a494eb82906fbfc5ec1&chksm=ebfc61abdc8be8bdec5312633542a64bc005755e74de9be69cf9157fb209c276477d73839bdb&mpshare=1&scene=1&srcid=0912Qc7gTYcbba4zVhYOVtHm#rd) 
