@@ -2,7 +2,7 @@
 
 - [Build Guide](https://github.com/Tencent/phxqueue/blob/master/README.md)
 
-- [Quickstart-with-Docker](https://github.com/Tencent/phxqueue/wiki/Quickstart-with-Docker)
+- [Quickstart with Docker](https://github.com/Tencent/phxqueue/wiki/Quickstart-with-Docker)
 
 # Chinese Documents
 
