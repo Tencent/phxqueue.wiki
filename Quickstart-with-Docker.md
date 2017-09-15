@@ -1,6 +1,6 @@
 Start a simulate cluster on one machine.
 
-Create PhxQueue image:
+Pull PhxQueue image:
 
 ```sh
 docker pull phxqueue/phxqueue
