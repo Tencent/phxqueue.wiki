@@ -1,4 +1,4 @@
-Start a simulate cluster on one machine.
+Start simulate cluster on one machine.
 
 Pull PhxQueue image:
 
