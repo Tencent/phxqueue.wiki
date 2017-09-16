@@ -8,7 +8,7 @@ PhxQueue的配置分为两类：队列配置和服务器配置。队列配置控
 
 队列Global配置设定队列的总体参数，文件路径为`etc/globalconfig.conf`。
 
-`topic_infos`配置项为Topic对象的数组。Topic对象有以下配置项：
+`topic_infos`根配置项为Topic的数组。每个Topic有以下配置项：
 
 配置项                   | 说明
 ------------------------|-------------------------------
@@ -78,7 +78,16 @@ Subscriber设置，有以下子配置项：
 
 文件路径为`etc/storeconfig.conf`。
 
-## 队列Consumer配置
+`stores`根配置项为Store的数组，每个Store包含以下配置项：
+
+配置项                | 说明
+---------------------|---------------------------------------------------
+`store_id`           | Store的唯一ID
+`addrs`              | 各个节点地址的数组
+`scale`              | 该Store的权重
+`pub_ids`            | 关联的SubscriberID
+
+### 队列Consumer配置
 
 文件路径为`etc/consumerconfig.conf`。
 
@@ -89,6 +98,18 @@ Subscriber设置，有以下子配置项：
 ### 队列Lock配置
 
 文件路径为`etc/lockconfig.conf`
+
+`locks`根配置项为Lock的数组，每个Lock包含以下配置项：
+
+配置项                | 说明
+---------------------|---------------------------------------------------
+`lock_id`            | Lock的唯一ID
+`addrs`              | 各个节点地址的数组
+`scale`              | 该Lock的权重
+
+#### 队列配置示例：多订阅
+
+#### 队列配置示例：多级重试
 
 ## 服务器配置
 
