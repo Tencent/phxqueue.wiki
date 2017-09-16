@@ -6,14 +6,14 @@ PhxQueue的配置分为两类：队列配置和服务器配置。队列配置控
 
 ### 队列Global配置
 
-配置文件为`etc/globalconfig.conf`。
+队列Global配置设定队列的总体参数，文件路径为`etc/globalconfig.conf`。
 
-配置项`topic_infos`为Topic对象的数组。Topic对象有以下配置项：
+`topic_infos`配置项为Topic对象的数组。Topic对象有以下配置项：
 
 配置项                   | 说明
 ------------------------|-------------------------------
 `topic_id`              | Topic的全局唯一id（不要求连续）
-`topic_name`            | Topic的名称
+`topic_name`            | Topic的名字
 `topic_config_path`     | 队列Topic配置的路径
 `store_config_path`     | 队列Store配置的路径
 `consumer_config_path`  | 队列Consumer配置的路径
@@ -22,23 +22,34 @@ PhxQueue的配置分为两类：队列配置和服务器配置。队列配置控
 
 ### 队列Topic配置
 
-配置文件为`etc/topicconfig.conf`。
+队列Topic配置设定一个Topic的具体参数，文件路径为`etc/topicconfig.conf`。
+
+`topic`配置项为Topic设置，有以下子配置项：
+
+配置项                             | 说明
+----------------------------------|---------------------------------------------------
+`topic_id`                        | Topic的全局唯一id（需与队列Global配置中指定的一致）
+`handle_ids`                      | Handler列表
+`store_paxos_batch_count`         | Store的Batch入队个数上限
+`store_paxos_batch_delay_time_ms` | Store的Batch入队时间上限
+
+每个Topic下面有多个Queue。可以指定多个Publisher（发布者）和Subscriber（订阅者）。一个Publisher关联到多个Queue。
 
 ### 队列Store配置
 
-配置文件为`etc/storeconfig.conf`。
+文件路径为`etc/storeconfig.conf`。
 
 ## 队列Consumer配置
 
-配置文件为`etc/consumerconfig.conf`。
+文件路径为`etc/consumerconfig.conf`。
 
 ### 队列Scheduler配置
 
-配置文件为`etc/schedulerconfig.conf`。
+文件路径为`etc/schedulerconfig.conf`。
 
 ### 队列Lock配置
 
-配置文件为`etc/lockconfig.conf`
+文件路径为`etc/lockconfig.conf`
 
 ## 服务器配置
 
@@ -52,24 +63,24 @@ PhxQueue的配置分为两类：队列配置和服务器配置。队列配置控
 
 ### Store服务器配置
 
-配置文件为`etc/store_server.0.conf`，配置中的数字替换为相应服务器节点的编号。
+文件路径为`etc/store_server.0.conf`，配置中的数字替换为相应服务器节点的编号。
 
 Store模块独有设置在`[Store]`节中。
 
 ### Consumer服务器配置
 
-配置文件为`etc/consumer_server.0.conf`，配置中的数字替换为相应服务器节点的编号。
+文件路径为`etc/consumer_server.0.conf`，配置中的数字替换为相应服务器节点的编号。
 
 Consumer模块独有设置在`[Consumer]`节中。
 
 ### Scheduler服务器配置
 
-配置文件为`etc/scheduler_server.0.conf`，配置中的数字替换为相应服务器节点的编号。
+文件路径为`etc/scheduler_server.0.conf`，配置中的数字替换为相应服务器节点的编号。
 
 Scheduler模块独有设置在`[Scheduler]`节中。
 
 ### Lock服务器配置
 
-配置文件为`etc/lock_server.0.conf`，配置中的数字替换为相应服务器节点的编号。
+文件路径为`etc/lock_server.0.conf`，配置中的数字替换为相应服务器节点的编号。
 
 Lock模块独有设置在`[Lock]`节中。
