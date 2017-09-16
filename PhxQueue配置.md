@@ -2,9 +2,9 @@
 
 PhxQueue的配置分为两类：队列配置和服务器配置。队列配置控制队列的整体参数，需要在所有服务器上部署且保证内容一致，默认实现的队列配置采用json格式。服务器配置只在相应的模块机器上部署，控制当前服务器的特殊参数。
 
-## 队列配置
+## 1. 队列配置
 
-### 队列Global配置
+### 1.1 队列Global配置
 
 队列Global配置设定队列的总体参数，文件路径为`etc/globalconfig.conf`。
 
@@ -20,7 +20,7 @@ PhxQueue的配置分为两类：队列配置和服务器配置。队列配置控
 `scheduler_config_path` | 队列Scheduler配置的路径
 `lock_config_path`      | 队列Lock配置的路径
 
-### 队列Topic配置
+### 1.2 队列Topic配置
 
 队列Topic配置设定一个Topic的具体参数，文件路径为`etc/topicconfig.conf`。
 
@@ -74,7 +74,7 @@ Subscriber设置，有以下子配置项：
 `use_dynamic_scale`      | 是否使用Scheduler进行负载均衡
 `skip_lock`              | 是否跳过Lock抢锁机制
 
-### 队列Store配置
+### 1.3 队列Store配置
 
 文件路径为`etc/storeconfig.conf`。
 
@@ -87,15 +87,15 @@ Subscriber设置，有以下子配置项：
 `scale`              | 该Store的权重
 `pub_ids`            | 关联的SubscriberID
 
-### 队列Consumer配置
+### 1.4 队列Consumer配置
 
 文件路径为`etc/consumerconfig.conf`。
 
-### 队列Scheduler配置
+### 1.5 队列Scheduler配置
 
 文件路径为`etc/schedulerconfig.conf`。
 
-### 队列Lock配置
+### 1.6 队列Lock配置
 
 文件路径为`etc/lockconfig.conf`
 
@@ -107,13 +107,13 @@ Subscriber设置，有以下子配置项：
 `addrs`              | 各个节点地址的数组
 `scale`              | 该Lock的权重
 
-#### 队列配置示例：多订阅
+### 1.7 队列配置示例：多订阅
 
-#### 队列配置示例：多级重试
+### 1.8 队列配置示例：多级重试
 
-## 服务器配置
+## 2. 服务器配置
 
-### 服务器公共配置
+### 2.1 服务器公共配置
 
 配置节              | 说明
 -------------------|------------------
@@ -121,25 +121,25 @@ Subscriber设置，有以下子配置项：
 `[Log]`            | 日志设置
 `[ServerTimeout]`  | 服务器超时设置
 
-### Store服务器配置
+### 2.2 Store服务器配置
 
 文件路径为`etc/store_server.0.conf`，配置中的数字替换为相应服务器节点的编号。
 
 Store模块独有设置在`[Store]`节中。
 
-### Consumer服务器配置
+### 2.3 Consumer服务器配置
 
 文件路径为`etc/consumer_server.0.conf`，配置中的数字替换为相应服务器节点的编号。
 
 Consumer模块独有设置在`[Consumer]`节中。
 
-### Scheduler服务器配置
+### 2.4 Scheduler服务器配置
 
 文件路径为`etc/scheduler_server.0.conf`，配置中的数字替换为相应服务器节点的编号。
 
 Scheduler模块独有设置在`[Scheduler]`节中。
 
-### Lock服务器配置
+### 2.5 Lock服务器配置
 
 文件路径为`etc/lock_server.0.conf`，配置中的数字替换为相应服务器节点的编号。
 
