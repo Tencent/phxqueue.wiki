@@ -12,7 +12,7 @@ PhxQueue的配置分为两类：队列配置和服务器配置。队列配置控
 
 配置项                   | 说明
 ------------------------|-------------------------------
-`topic_id`              | Topic的全局唯一id（不要求连续）
+`topic_id`              | Topic的全局唯一ID（不要求连续）
 `topic_name`            | Topic的名字
 `topic_config_path`     | 队列Topic配置的路径
 `store_config_path`     | 队列Store配置的路径
@@ -24,16 +24,27 @@ PhxQueue的配置分为两类：队列配置和服务器配置。队列配置控
 
 队列Topic配置设定一个Topic的具体参数，文件路径为`etc/topicconfig.conf`。
 
-`topic`配置项为Topic设置，有以下子配置项：
+一个Topic有多个Publisher（发布者）和Subscriber（订阅者）。每个Publisher关联到多个Queue（类似于Kafka中的Partition）。
+
+#### `topic`配置项
+
+Topic设置，有以下子配置项：
 
 配置项                             | 说明
 ----------------------------------|---------------------------------------------------
-`topic_id`                        | Topic的全局唯一id（需与队列Global配置中指定的一致）
+`topic_id`                        | Topic的全局唯一ID（需与队列Global配置中指定的一致）
 `handle_ids`                      | Handler列表
 `store_paxos_batch_count`         | Store的Batch入队个数上限
 `store_paxos_batch_delay_time_ms` | Store的Batch入队时间上限
 
-每个Topic下面有多个Queue。可以指定多个Publisher（发布者）和Subscriber（订阅者）。一个Publisher关联到多个Queue。
+#### `queue_infos`配置项
+
+Queue组设置，有以下子配置项：
+
+配置项                    | 说明
+-------------------------|---------------------------------------------------
+`queue_info_id`          | Queue组的唯一ID
+`ranges`                 | Queue组的范围
 
 ### 队列Store配置
 
