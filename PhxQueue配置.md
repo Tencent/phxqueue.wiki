@@ -30,21 +30,29 @@ PhxQueue的配置分为两类：队列配置和服务器配置。队列配置控
 
 Topic设置，有以下子配置项：
 
-配置项                             | 说明
-----------------------------------|---------------------------------------------------
-`topic_id`                        | Topic的全局唯一ID（需与队列Global配置中指定的一致）
-`handle_ids`                      | Handler列表
-`store_paxos_batch_count`         | Store的Batch入队个数上限
-`store_paxos_batch_delay_time_ms` | Store的Batch入队时间上限
+配置项                               | 说明                                              | 类型
+------------------------------------|---------------------------------------------------|------------
+`topic_id`                          | Topic的全局唯一ID（需与队列Global配置中指定的一致）  | int32, 必须
+`handle_ids`                        | Handler列表                                       | int32, 必须
+`items_byte_size_limit`             | 一次入队的尺寸上限                                 | int32, 不建议修改
+`batch_limit`                       | 一次出队的尺寸上限                                  | int32, 不建议修改
+`store_paxos_batch_count`           | Store的Batch入队个数上限                           | int32
+`store_paxos_batch_delay_time_ms`   | Store的Batch入队时间上限                           | int32
+`store_adjust_master_rate_time_interval_s` | Store调整master权重时间间隔                  | int32
+`consumer_lock_lease_time_s`        | Consumer租约时长                                   | int32, 不建议修改
+`scheduler_get_scale_interval_s`    | Scheduler负载均衡准备时间                           | int32, 不建议修改
+`scheduler_load_balance_interval_s` | Scheduler负载均衡时间间隔                           | int32, 不建议修改
+`scheduler_lock_lease_time_s`       | Scheduler租约时长                                  | int32, 不建议修改
+`lock_adjust_master_rate_time_interval_s` | Lock调整master权重时间间隔                    | int32
 
 #### `queue_infos`配置项
 
 Queue组设置，有以下子配置项：
 
-配置项                    | 说明
--------------------------|---------------------------------------------------
-`queue_info_id`          | Queue组的唯一ID
-`ranges`                 | Queue组的范围
+配置项                    | 说明                 | 类型          | 例子
+-------------------------|----------------------|---------------|--------------------
+`queue_info_id`          | Queue组的唯一ID       | int32, 必须   | 1
+`ranges`                 | Queue组的范围列表     | string, 必须  | ["0-4", "10-12"]
 
 #### `pubs`配置项
 
