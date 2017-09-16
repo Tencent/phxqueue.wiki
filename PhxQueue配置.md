@@ -46,6 +46,26 @@ Queue组设置，有以下子配置项：
 `queue_info_id`          | Queue组的唯一ID
 `ranges`                 | Queue组的范围
 
+#### `pubs`配置项
+
+Publisher设置，有以下子配置项：
+
+配置项                    | 说明
+-------------------------|---------------------------------------------------
+`pub_id`                 | Publisher的唯一ID
+`sub_ids`                | 关联的Subscriber列表
+`queue_info_ids`         | Queue组的列表
+
+#### `subs`配置项
+
+Subscriber设置，有以下子配置项：
+
+配置项                    | 说明
+-------------------------|---------------------------------------------------
+`sub_id`                 | Subscriber的唯一ID
+`use_dynamic_scale`      | 是否使用Scheduler进行负载均衡
+`skip_lock`              | 是否跳过Lock抢锁机制
+
 ### 队列Store配置
 
 文件路径为`etc/storeconfig.conf`。
