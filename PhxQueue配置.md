@@ -125,22 +125,40 @@ Subscriber设置，有以下子配置项：
 
 文件路径为`etc/store_server.0.conf`，配置中的数字替换为相应服务器节点的编号。
 
-Store模块独有设置在`[Store]`节中。
+Store模块独有设置在`[Store]`节中：
+
+配置项                         | 说明                | 类型
+-------------------------------|--------------------|------------
+`Topic`                        | 所属Topic           | string
+`DataDirPath`                  | 数据目录路径         | string
+`PhxQueueGlobalConfigPath`     | 全局配置路径         | string
+`PaxosPort`                    | Paxos端口           | int32
+`NPaxosIOThread`               | Paxos IO线程数      | int32
 
 ### 2.3 Consumer服务器配置
 
 文件路径为`etc/consumer_server.0.conf`，配置中的数字替换为相应服务器节点的编号。
 
-Consumer模块独有设置在`[Consumer]`节中。
-
 ### 2.4 Scheduler服务器配置
 
 文件路径为`etc/scheduler_server.0.conf`，配置中的数字替换为相应服务器节点的编号。
 
-Scheduler模块独有设置在`[Scheduler]`节中。
+Scheduler模块独有设置在`[Scheduler]`节中：
+
+配置项                         | 说明                | 类型
+-------------------------------|--------------------|------------
+`Topic`                        | 所属Topic           | string
+`PhxQueueGlobalConfigPath`     | 全局配置路径         | string
 
 ### 2.5 Lock服务器配置
 
 文件路径为`etc/lock_server.0.conf`，配置中的数字替换为相应服务器节点的编号。
 
-Lock模块独有设置在`[Lock]`节中。
+Lock模块独有设置在`[Lock]`节中：
+
+配置项                         | 说明                | 类型
+-------------------------------|--------------------|------------
+`Topic`                        | 所属Topic           | string
+`DataDirPath`                  | 数据目录路径         | string
+`PhxQueueGlobalConfigPath`     | 全局配置路径         | string
+`PaxosPort`                    | Paxos端口           | int32
