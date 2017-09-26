@@ -109,6 +109,46 @@ Subscriber设置，有以下子配置项：
 
 ### 1.7 队列配置示例：多订阅
 
+配置一个Topic，该Topic的ID为1000；单个Publisher，ID为1；多个Subscriber，ID为1和2：
+
+```
+{
+  "topic":
+  {
+    "topic_id": "1000",
+    "handle_ids": ["1", "2"],
+  },
+  "queue_infos":
+  [
+    {
+      "queue_info_id": "1",
+      "ranges": ["0"]
+    }
+  ],
+  "pubs":
+  [
+    {
+      "pub_id": "1",
+      "sub_ids": ["1", "2"],
+      "queue_info_ids": ["1"]
+    }
+  ],
+  "subs":
+  [
+    {
+      "sub_id": "1",
+      "use_dynamic_scale": "0",
+      "skip_lock": "1"
+    },
+    {
+      "sub_id": "2",
+      "use_dynamic_scale": "0",
+      "skip_lock": "1"
+    }
+  ]
+}
+```
+
 ### 1.8 队列配置示例：多级重试
 
 ## 2. 服务器配置
