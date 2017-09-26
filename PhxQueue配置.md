@@ -109,7 +109,7 @@ Subscriber设置，有以下子配置项：
 
 ### 1.7 队列配置示例：多订阅
 
-配置一个Topic，该Topic的ID为1000；单个Publisher，ID为1；多个Subscriber，ID为1和2：
+配置一个Topic，该Topic的ID为1000；单个Publisher，ID为1；多个Subscriber，ID为1和2。修改`topicconfig.conf`如下：
 
 ```
 {
