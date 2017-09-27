@@ -151,7 +151,7 @@ Subscriber设置，有以下子配置项：
 }
 ```
 
-修改`etc/consumerconfig.conf`，指派Consumer处理Subscriber1和Subscriber2。确保相应Consumer的`sub_ids`配置如下或者不配置`sub_ids`（不配置默认处理所有Subscriber）：
+修改`etc/consumerconfig.conf`，指派Consumer处理Subscriber1和Subscriber2。确保相应Consumer的`sub_ids`配置如下或者不配置`sub_ids`（不配置则默认处理所有Subscriber）：
 ```
 {
   "consumers":
