@@ -109,7 +109,9 @@ Subscriber设置，有以下子配置项：
 
 ### 1.7 队列配置示例：多订阅
 
-配置一个Topic，该Topic的ID为1000；单个Publisher，ID为1；多个Subscriber，ID为1和2。修改`etc/topicconfig.conf`如下：
+配置一个Topic，该Topic的ID为1000；单个Publisher，ID为1；多个Subscriber，ID为1和2。
+
+修改`etc/topicconfig.conf`如下：
 
 ```
 {
@@ -145,6 +147,21 @@ Subscriber设置，有以下子配置项：
       "use_dynamic_scale": "0",
       "skip_lock": "1"
     }
+  ]
+}
+```
+
+修改`etc/consumerconfig.conf`，确保`sub_ids`配置如下或者不配置`sub_ids`：
+```
+{
+  "consumers":
+  [
+    {
+      ...
+      "scale": "1000",
+      "sub_ids": [1, 2]                                                                                                                                        
+    },
+    ...
   ]
 }
 ```
