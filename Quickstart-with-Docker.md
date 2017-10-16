@@ -11,7 +11,7 @@ Run PhxQueue container:
 
 ```sh
 docker run --name=phxqueue_1 phxqueue/phxqueue
-docker ls -a | grep phxqueue
+docker ps -a | grep phxqueue
 ```
 
 Run `bash` from PhxQueue container in another terminal:
