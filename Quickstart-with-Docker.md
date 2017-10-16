@@ -10,7 +10,7 @@ docker images | grep phxqueue
 Run PhxQueue container:
 
 ```sh
-dokcer run --name=phxqueue_1 phxqueue/phxqueue
+docker run --name=phxqueue_1 phxqueue/phxqueue
 docker ls -a | grep phxqueue
 ```
 
