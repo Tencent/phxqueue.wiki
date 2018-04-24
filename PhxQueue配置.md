@@ -85,7 +85,7 @@ Subscriber设置，有以下子配置项：
 `store_id`           | Store的唯一ID
 `addrs`              | 各个节点地址的数组
 `scale`              | 该Store的权重
-`pub_ids`            | 关联的SubscriberID
+`pub_ids`            | 关联的PublisherID
 
 ### 1.4 队列Consumer配置
 
