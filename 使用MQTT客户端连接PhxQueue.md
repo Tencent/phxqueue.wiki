@@ -1,4 +1,4 @@
-阅读本文前，请先确保已经完成了[PhxQueue部署MQTT支持](mqtt_broker.md)中所述的前置工作。
+阅读本文前，请先确保已经完成了[PhxQueue部署MQTT支持](PhxQueue部署MQTT支持)中所述的前置工作。
 
 支持MQTT的分支：<https://github.com/Tencent/phxqueue/tree/mqtt>
 
