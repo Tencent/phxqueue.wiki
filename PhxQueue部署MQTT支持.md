@@ -73,7 +73,7 @@ tail -f log/mqttbroker.0/mqttbroker_main.INFO
 
 由于需要支持MQTT的QoS、顺序会话保持等特性，使用MQTT协议时有如下限制：
 
-1. mqtt的topic必须为（'/' + phxqueue_topic + '/' + 'phxqueue_pub_id' + '/'）。
+1. mqtt的topic必须为（`/` + phxqueue_topic + `/` + phxqueue_pub_id + `/`）。
 1. 一个pub只允许绑定一个queue。
 2. 一个queue只允许绑定一个pub。
 3. 关闭重试换队列开关。
