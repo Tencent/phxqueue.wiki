@@ -67,7 +67,7 @@ tail -f log/mqttbroker.0/mqttbroker_main.INFO
 
 ## 启动MQTT客户端
 
-[使用MQTT客户端连接PhxQueue](mqtt_client.md)
+[使用MQTT客户端连接PhxQueue](%E4%BD%BF%E7%94%A8MQTT%E5%AE%A2%E6%88%B7%E7%AB%AF%E8%BF%9E%E6%8E%A5PhxQueue)
 
 ## 注意事项
 
