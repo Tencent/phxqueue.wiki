@@ -1,5 +1,3 @@
-# PhxQueue部署MQTT支持
-
 支持MQTT的分支：<https://github.com/Tencent/phxqueue/tree/mqtt>
 
 PhxQueue支持MQTT协议。通过MQTT协议接入PhxQueue时，使用者可以直接使用标准MQTT客户端，无需自己再添加Consumer处理代码，而且业务端不再局限于
