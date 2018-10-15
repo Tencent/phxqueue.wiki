@@ -39,7 +39,7 @@ java -jar mqtt-spy-1.0.1-beta-b18-jar-with-dependencies.jar
 
 ## 订阅主题
 
-切换到接收者`mqtt-spy-sub@localhost`窗口，点击中部的`New`按钮，输入`/test/1/`并点击`Subscribe`按钮以订阅这个主题。主题名必须为（'/' + phxqueue_topic_name + '/' + 'phxqueue_pub_id' + '/'），否则会订阅失败。
+切换到接收者`mqtt-spy-sub@localhost`窗口，点击中部的`New`按钮，输入`/test/1/`并点击`Subscribe`按钮以订阅这个主题。主题名必须为（`/` + phxqueue_topic_name + `/` + phxqueue_pub_id + `/`），否则会订阅失败。
 
 ![mqtt-spy-3](https://user-images.githubusercontent.com/37318615/46927992-ec0a2a00-d06a-11e8-941e-8f56f1ba58e6.png)
 
